@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap RTL</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.rtl.min.css"
+      integrity="sha384-fFMX5LqaHoT6olm8r/JTe3Dg4+vFEFXrVlhIo8IGs96iA+JhgKLLYwY4y2fHeyMY"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+   
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+
+  </head>
+  <body>
+   
+<!-- هدر دسکتاپ -->
+<header class="container-fluid bg-white px-0 d-none d-lg-flex header-main">
+  <div class="d-flex align-items-center w-100 h-100 pe-4 header-content">
+
+    <!-- لوگو -->
+    <div class="me-2">
+      <a href="#">
+        <img src="images/mftlogo.png" width="120" class="img-fluid" alt="لوگو">
+      </a>
+    </div>
+
+    <!-- منوی اصلی -->
+    <nav>
+      <ul class="nav flex-nowrap mt-3 gap-2">
+
+        <li class="nav-item">
+          <a href="#" class="nav-link text-secondary menu-link">دپارتمان‌ها</a>
+        </li>
+
+        <li class="nav-item">
+          <a href="#" class="nav-link text-secondary menu-link">مراکز</a>
+        </li>
+
+        <li class="nav-item">
+          <a href="#" class="nav-link text-secondary menu-link">تقویم آموزشی</a>
+        </li>
+
+        <!-- خدمات آموزشی -->
+        <li class="nav-item position-relative public-item">
+          <a href="#" class="nav-link text-secondary menu-link">خدمات آموزشی</a>
+
+          <div class="public-submenu bg-white shadow rounded-1">
+            <a href="#">اموربین الملل</a>
+            <a href="#">اموزش های سازمانی</a>
+            <a href="#">کاریابی الکترونیکی (کارتلنت)</a>
+            <a href="#">خدمات فنی حرفه ای (ازمون،کواهینامه)</a>
+          </div>
+        </li>
+
+        <li class="nav-item">
+          <a href="#" class="nav-link text-secondary menu-link">امور نمایندگی‌ها</a>
+        </li>
+
+        <!-- روابط عمومی -->
+        <li class="nav-item position-relative public-item">
+          <a href="#" class="nav-link text-secondary menu-link">روابط عمومی</a>
+
+          <div class="public-submenu bg-white shadow rounded-1">
+            <a href="#">پادکست های مجتمع فنی تهران (کتب صوتی)</a>
+            <a href="#">اخبار</a>
+            <a href="#">مقالات</a>
+
+            <!-- زیرمنوی خبرنامه -->
+            <div class="submenu-item position-relative">
+              <a href="#">خبرنامه</a>
+
+              <div class="submenu-level-two bg-white shadow rounded-1">
+                <a href="#">خبرنامه الکترونیکی 1401</a>
+                <a href="#">خبرنامه الکترونیکی 1402</a>
+                <a href="#">خبرنامه الکترونیکی 1403</a>
+                <a href="#">خبرنامه الکترونیکی 1404</a>
+              </div>
+            </div>
+
+            <a href="#">مسئولیت های اجتماعی (CSR)</a>
+            <a href="#">دفترچه دیجیتال معرفی فعالیت های مجتمع فنی تهران</a>
+          </div>
+        </li>
+
+      </ul>
+    </nav>
+
+    <!-- حساب کاربری و آیکون‌ها -->
+
+<div class="user-section d-flex flex-row align-items-center gap-4 ms-auto mt-4">
+  <a href="#" class="text-secondary text-decoration-none">
+    حساب کاربری
+  </a>
+
+  <a href="#" class="text-secondary">
+    <i class="bi bi-person-circle fs-5 text-primary"></i>
+  </a>
+
+  <a href="#" class="text-secondary">
+    <i class="bi bi-search fs-5 text-primary"></i>
+  </a>
+</div>
+
+</header>
+
+
+<!-- هدر موبایل -->
+<header class="container-fluid bg-white d-flex d-lg-none align-items-center mobile-header px-0">
+
+    <!-- منو سمت راست -->
+    <div class="menu-icon">
+        <i class="bi bi-list fs-1 text-secondary" onclick="openMobileMenu()"></i>
+    </div>
+
+    <!-- لوگو وسط -->
+    <div class="logo">
+        <img src="images/mftlogo.png" width="110" alt="لوگو">
+    </div>
+
+    <!-- جستجو سمت چپ -->
+    <div class="search-icon">
+        <i class="bi bi-search fs-4 text-primary"></i>
+    </div>
+
+</header>
+
+<!-- منوی بازشونده موبایل -->
+<div class="mobile-menu bg-white" id="mobileMenu">
+
+  <div class="mobile-menu-header d-flex align-items-center justify-content-between border-bottom px-3">
+    <span>منوی سایت</span>
+    <i class="bi bi-x-lg" onclick="closeMobileMenu()"></i>
+  </div>
+
+  <div class="mobile-menu-content p-3">
+
+    <!-- پنل کاربران -->
+    <div class="d-flex flex-nowrap gap-3 mb-3 mobile-user-row">
+
+      <div class="flex-fill bg-light rounded-3 p-3 text-center mobile-user">
+        <i class="bi bi-person-fill"></i>
+        پنل دانشپذیر
+      </div>
+
+      <div class="flex-fill bg-light rounded-3 p-3 text-center mobile-user">
+        <i class="bi bi-person-fill"></i>
+        پنل اساتید
+      </div>
+
+    </div>
+
+    <!-- لینک‌ها -->
+    <div class="mobile-link">دپارتمان ها</div>
+    <div class="mobile-link">مراکز</div>
+    <div class="mobile-link">تقویم آموزشی</div>
+    <div class="mobile-link">خدمات آموزشی</div>
+    <div class="mobile-link">امور نمایندگی ها</div>
+    <div class="mobile-link">روابط عمومی</div>
+    <div class="mobile-link">مقالات</div>
+    <div class="mobile-link">مسئولیت های اجتماعی</div>
+    <div class="mobile-link">اخبار</div>
+    <div class="mobile-link">پادکست</div>
+    <div class="mobile-link">اموزش</div>
+    <div class="mobile-link">تحصیل</div>
+
+  </div>
+</div>
+
+<hr>
+ <!-- کادر زرد  -->
+<a href="#" dir="rtl"
+   class="alert mb-3 alert-warning text-center text-dark text-decoration-none
+          d-flex flex-column justify-content-center align-items-center
+          mx-auto p-2 shadow-lg notice-box">
+
+    <h4 class="fw-bold mb-3">
+        شروع ثبت نام بوت کمپ های نوروز 1406
+    </h4>
+
+    <p class="fs-6 fw-semibold mb-0">
+        با ثبت نام زود هنگام در بوت کمپ های نوروزی از تخفیفات پلکانی
+        (10 تا 30 درصد) بهره مند گردید.
+        جهت مشاهده برنامه ها کلیک نمایید.
+    </p>
+
+</a>
+<section class="container-fluid mt-4" dir="rtl">
+
+    <div class="row align-items-center">
+
+        <!-- ستون سمت راست: معرفی مجتمع -->
+        <div class="col-lg-4 col-md-12 text-center p-4">
+
+            <h4 class="fw-bold mb-4">
+                مجتمع فنی تهران، پیشرو در حوزه مهارت‌آموزی و توسعه اشتغال مولد.
+            </h4>
+
+            <p class="mb-4">
+                مجتمع فنی تهران ماموریت خود را توسعه اشتغال و کارآفرینی
+                از طریق آموزش‌های مهارت‌محور می‌داند.
+            </p>
+
+            <a href="#" class="btn btn-primary rounded-pill px-4 mb-4">
+                مشاهده دپارتمان‌ها
+            </a>
+
+         <div class="d-none d-lg-flex flex-wrap justify-content-center gap-2">
+
+    <a href="#" class="btn btn-outline-primary rounded-pill">
+        دانش سلامت
+    </a>
+
+    <a href="#" class="btn btn-outline-primary rounded-pill">
+        فناوری اطلاعات و ارتباطات
+    </a>
+
+    <a href="#" class="btn btn-outline-primary rounded-pill">
+        معماری
+    </a>
+
+    <a href="#" class="btn btn-outline-primary rounded-pill">
+        تشریفات و گردشگری
+    </a>
+
+    <a href="#" class="btn btn-outline-primary rounded-pill">
+        علوم مالی و حسابداری
+    </a>
+
+</div>
+
+        </div>
+
+
+        <!-- ستون سمت چپ: اسلایدر -->
+      
+<div class="col-lg-8 col-md-12 p-3 d-flex justify-content-end">
+
+    <div class="swiper mySwiper">
+
+        <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+                <img src="images/1.jpeg"
+                     class="img-fluid rounded-4 w-100"
+                     alt="">
+            </div>
+
+            <div class="swiper-slide">
+                <img src="images/10.jpeg"
+                     class="img-fluid rounded-4 w-100"
+                     alt="">
+            </div>
+
+            <div class="swiper-slide">
+                <img src="images/2.jpeg"
+                     class="img-fluid rounded-4 w-100"
+                     alt="">
+            </div>
+
+            <div class="swiper-slide">
+                <img src="images/9.jpeg"
+                     class="img-fluid rounded-4 w-100"
+                     alt="">
+            </div>
+
+            <div class="swiper-slide">
+                <img src="images/3.jpeg"
+                     class="img-fluid rounded-4 w-100"
+                     alt="">
+            </div>
+
+            <div class="swiper-slide">
+                <img src="images/8.jpeg"
+                     class="img-fluid rounded-4 w-100"
+                     alt="">
+            </div>
+               <div class="swiper-slide">
+                <img src="images/4.jpeg"
+                     class="img-fluid rounded-4 w-100"
+                     alt="">
+            </div>
+               <div class="swiper-slide">
+                <img src="images/7.jpeg"
+                     class="img-fluid rounded-4 w-100"
+                     alt="">
+            </div>
+               <div class="swiper-slide">
+                <img src="images/5.jpeg"
+                     class="img-fluid rounded-4 w-100"
+                     alt="">
+            </div>
+               <div class="swiper-slide">
+                <img src="images/6.jpeg"
+                     class="img-fluid rounded-4 w-100"
+                     alt="">
+            </div>
+
+        </div>
+
+        <!-- دکمه قبلی -->
+        <div class="swiper-button-prev"></div>
+
+        <!-- دکمه بعدی -->
+        <div class="swiper-button-next"></div>
+
+        <!-- نقطه‌های پایین -->
+        <div class="swiper-pagination"></div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- بخش خدمات -->
+<section class="container-fluid bg-light py-5">
+
+    <div class="container">
+
+     <div class="row service-row justify-content-center text-center">
+
+            <!-- آیتم اول -->
+            <div class="col-auto">
+                <a href="#" class="service-item text-decoration-none text-dark d-block bg-white p-3">
+                    <img src="images/1.svg" class="img-fluid mb-2" alt="">
+                    <h5>تقویم اموزشی</h5>
+                    <p class="text-secondary small lh-lg mb-0">
+                        اولین و برترین اموزشگاه خصوصی در کشور ایران
+                    </p>
+                </a>
+            </div>
+
+            <!-- آیتم دوم -->
+            <div class="col-auto">
+                <a href="#" class="service-item text-decoration-none text-dark d-block bg-white p-3">
+                    <img src="images/2.svg" class="img-fluid mb-2" alt="">
+                    <h5>نمایندگی های فعال</h5>
+                    <p class="text-secondary small lh-lg mb-0">
+                        با بیش از ۵۰ نمایندگی معتبر در سراسر ایران و کشور های همسایه
+                    </p>
+                </a>
+            </div>
+
+            <!-- آیتم سوم -->
+            <div class="col-auto">
+                <a href="#" class="service-item text-decoration-none text-dark d-block bg-white p-3">
+                    <img src="images/3.svg" class="img-fluid mb-2" alt="">
+                    <h5>استعلام مدارک</h5>
+                    <p class="text-secondary small lh-lg mb-0">
+                        استعلام انلاین کلیه مدارک به صورت تاییدی و الکترونیکی
+                    </p>
+                </a>
+            </div>
+
+            <!-- آیتم چهارم -->
+            <div class="col-auto">
+                <a href="#" class="service-item text-decoration-none text-dark d-block bg-white p-3">
+                    <img src="images/4.svg" class="img-fluid mb-2" alt="">
+                    <h5>شیوه های اجرا</h5>
+                    <p class="text-secondary small lh-lg mb-0">
+                        4 شیوه برگزاری دوره ها در مجتمع فنی تهران
+                    </p>
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="container-fluid py-5" dir="rtl">
+
+    <!-- عنوان دپارتمان -->
+    <div class="text-start mb-5">
+        <h4 style="margin-right: 50px;" class="fw-bold">دپارتمان ها</h4>
+    </div>
+
+    <!-- کارت ها -->
+    <div class="row row-cols-1 row-cols-lg-3 gx-5 gy-4">
+
+        <!-- 1 -->
+        <div class="col">
+            <a href="#" class="department-item d-flex align-items-center gap-3 p-3 h-100 rounded-4 text-decoration-none text-dark">
+                <img src="images/1.png" width="50" height="50" alt="">
+                <div>
+                    <h5>فناوری اطلاعات و ارتباطات</h5>
+                    <p class="text-secondary small mb-0">
+                        با طیفی از دوره های تخصصی و مهارتی در مرکز آموزشی مجتمع فنی تهران با دنیای IT همگام باشید.
+                    </p>
+                </div>
+            </a>
+        </div>
+
+        <!-- 2 -->
+        <div class="col">
+            <a href="#" class="department-item d-flex align-items-center gap-3 p-3 h-100 rounded-4 text-decoration-none text-dark">
+                <img src="images/2.png" width="50" height="50" alt="">
+               <div>
+                    <h5>علوم مهندسی</h5>
+                    <p class="text-secondary small mb-0">
+                        پیشرو در اجرای آموزش های تخصصی فنی مهندسی.
+                    </p>
+                </div>
+            </a>
+        </div>
+
+        <!-- 3 -->
+        <div class="col">
+            <a href="#" class="department-item d-flex align-items-center gap-3 p-3 h-100 rounded-4 text-decoration-none text-dark">
+                <img src="images/3.png" width="50" height="50" alt="">
+                <div>
+                    <h5>برق و الکترونیک</h5>
+                    <p class="text-secondary small mb-0">
+                        پیشتاز در آموزش دوره های تخصصی برق، الکترونیک و اتوماسیون صنعتی.
+                    </p>
+                </div>
+            </a>
+        </div>
+  
+        <!-- 4 -->
+        <div class="col">
+            <a href="#" class="department-item d-flex align-items-center gap-3 p-3 h-100 rounded-4 text-decoration-none text-dark">
+                <img src="images/4.png" width="50" height="50" alt="">
+              <div>
+                    <h5>کودک و نوجوان</h5>
+                    <p class="text-secondary small mb-0">
+                        آموزش مفاهیم کاربردی و مهارتی متناسب با استانداردهای روز دنیا برای کودکان و نوجوانان.
+                    </p>
+                </div>
+            </a>
+        </div>
+
+        <!-- 5 -->
+        <div class="col">
+            <a href="#" class="department-item d-flex align-items-center gap-3 p-3 h-100 rounded-4 text-decoration-none text-dark">
+                <img src="images/5.png" width="50" height="50" alt="">
+              <div>
+                    <h5>زبانهای خارجی</h5>
+                    <p class="text-secondary small mb-0">
+                        برگزاری دوره های زبان طبق استاندارد CEFR و دوره های آمادگی آزمون.
+                    </p>
+                </div>
+            </a>
+        </div>
+
+        <!-- 6 -->
+        <div class="col">
+            <a href="#" class="department-item d-flex align-items-center gap-3 p-3 h-100 rounded-4 text-decoration-none text-dark">
+                <img src="images/6.png" width="50" height="50" alt="">
+                <div>
+                    <h5>دانش سلامت</h5>
+                    <p class="text-secondary small mb-0">
+                        آموزش دوره های تخصصی و مهارتی سلامت و زیبایی و پیشروی در سلامت شما.
+                    </p>
+                </div>
+            </a>
+        </div>
+
+        <!-- 7 -->
+        <div class="col">
+            <a href="#" class="department-item d-flex align-items-center gap-3 p-3 h-100 rounded-4 text-decoration-none text-dark">
+                <img src="images/7.png" width="50" height="50" alt="">
+                <div>
+                    <h5> معماری </h5>
+                    <p class="text-secondary small mb-0">
+                        مجری دوره های تخخصی دکوراسیون داخلی و معماری نرم افزار های تخصصی معماری با هدف بازکار داخلی و خارجی.
+                    </p>
+                </div>
+            </a>
+        </div>
+
+        <!-- 8 -->
+        <div class="col">
+            <a href="#" class="department-item d-flex align-items-center gap-3 p-3 h-100 rounded-4 text-decoration-none text-dark">
+                <img src="images/8.png" width="50" height="50" alt="">
+                <div>
+                    <h5>فناوری مد و پوشاک</h5>
+                    <p class="text-secondary small mb-0">
+                        ارائه دوره های آموزشی در صنعت مد و پوشاک همگام با نیاز های جامعه.
+                    </p>
+                </div>
+            </a>
+        </div>
+
+        <!-- 9 -->
+        <div class="col">
+            <a href="#" class="department-item d-flex align-items-center gap-3 p-3 h-100 rounded-4 text-decoration-none text-dark">
+                <img src="images/9.png" width="50" height="50" alt="">
+                <div>
+                    <h5>هنر، سینما و تولید محتوا</h5>
+                    <p class="text-secondary small mb-0">
+                        برگزاری دوره های تخصصی طراحی و تولید محتوای دیجیتال.
+                    </p>
+                </div>
+            </a>
+        </div>
+
+        <!-- 10 -->
+        <div class="col">
+            <a href="#" class="department-item d-flex align-items-center gap-3 p-3 h-100 rounded-4 text-decoration-none text-dark">
+                <img src="images/10.png" width="50" height="50" alt="">
+                 <div>
+                    <h5>مرکز همکاری های بین الملل</h5>
+                    <p class="text-secondary small mb-0">
+                        اظهار مدارم معتبر بین المللی ترجمه رسمی گواهینامه های مجتمع فنی.
+                    </p>
+                </div>
+            </a>
+        </div>
+
+        <!-- 11 -->
+        <div class="col">
+            <a href="#" class="department-item d-flex align-items-center gap-3 p-3 h-100 rounded-4 text-decoration-none text-dark">
+                <img src="images/11.png" width="50" height="50" alt="">
+                <div>
+                    <h5>  تشریفات و گردشگری </h5>
+                    <p class="text-secondary small mb-0">
+                            مجری برتر دوره های مدیرت کافی شاپ اشپزی ملل و هتل داری.
+                    </p>
+                </div>
+            </a>
+        </div>
+
+        <!-- 12 -->
+        <div class="col">
+            <a href="#" class="department-item d-flex align-items-center gap-3 p-3 h-100 rounded-4 text-decoration-none text-dark">
+                <img src="images/12.png" width="50" height="50" alt="">
+                <div>
+                    <h5>علوم مالی و حسابداری </h5>
+                    <p class="text-secondary small mb-0">
+                        اموزش حسابداری و مالی و بورس و سرمایه گذاری ارز دیجیتال 
+                    </p>
+                </div>
+            </a>
+        </div>
+
+        <!-- 13 -->
+        <div class="col">
+            <a href="#" class="department-item d-flex align-items-center gap-3 p-3 h-100 rounded-4 text-decoration-none text-dark">
+                <img src="images/13.png" width="50" height="50" alt="">
+                <div>
+                    <h5>صنایع دریایی</h5>
+                    <p class="text-secondary small mb-0">
+                           تربیت نیروی متخصص در رمینه غواصی صنعتی و امور دریایی مطابق با استاندار جهانی 
+                    </p>
+                </div>
+            </a>
+        </div>
+
+        <!-- 14 -->
+        <div class="col">
+            <a href="#" class="department-item d-flex align-items-center gap-3 p-3 h-100 rounded-4 text-decoration-none text-dark">
+                <img src="images/14.png" width="50" height="50" alt="">
+                <div>
+                    <h5>   مدیریت و کسب و کار </h5>
+                    <p class="text-secondary small mb-0">
+                        برگزار کننده دوره های اموزشی تخصصی مدیرت و مجری تحصیلات تکمیلی MBAوDBA
+                    </p>
+                </div>
+            </a>
+        </div>
+
+        <!-- 15 -->
+        <div class="col">
+            <a href="#" class="department-item d-flex align-items-center gap-3 p-3 h-100 rounded-4 text-decoration-none text-dark">
+                <img src="images/15.png" width="50" height="50" alt="">
+                <div>
+                    <h5>حقوق</h5>
+                    <p class="text-secondary small mb-0">
+                        دپارتمان حقوق نهادی اموزشی و پژوهشی است که به مطالبه و اموزش قوانین کمک میکند.
+                    </p>
+                </div>
+            </a>
+        </div>
+
+         <!-- 16 -->
+        <div class="col">
+            <a href="#" class="department-item d-flex align-items-center gap-3 p-3 h-100 rounded-4 text-decoration-none text-dark">
+                <img src="images/16.png" width="50" height="50" alt="">
+                <div>
+                    <h5> رشد و توسعه فردی </h5>
+                    <p class="text-secondary small mb-0">
+                        دپارتمان رشد و توسعه فردی با هدف ارتقای مهارت های فردی برای گروه های سنی مختلف فعایلت میکد.
+                    </p>
+                </div>
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+<script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+    crossorigin="anonymous">
+</script>
+<!-- موبایل  -->
+<script>
+    function openMobileMenu() {
+        document.getElementById("mobileMenu").style.display = "block";
+    }
+
+    function closeMobileMenu() {
+        document.getElementById("mobileMenu").style.display = "none";
+    }
+</script>
+
+<!-- فایل Swiper -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+<!--   اجرای اسلایدر سوپیر اولی-->
+<script>
+    var swiper = new Swiper(".mySwiper", {
+
+        effect: "cards",
+
+        grabCursor: true,
+
+        loop: true,
+
+        cardsEffect: {
+            slideShadows: false,
+            rotate: true,
+            perSlideOffset: 12,
+        },
+
+        autoplay: {
+            delay: 3000,
+        },
+
+        pagination: {
+            el: ".swiper-pagination",
+            clickable: true,
+        },
+
+        navigation: {
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
+        },
+
+    });
+</script>
+
+</body>
+
+  </body>
+</html>

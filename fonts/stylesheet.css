@@ -1,0 +1,12 @@
+@font-face {
+    font-family: 'IRANSansXFaNum';
+    src: url('IRANSansXFaNum-Regular.eot');
+    src: url('IRANSansXFaNum-Regular.eot?#iefix') format('embedded-opentype'),
+        url('IRANSansXFaNum-Regular.woff2') format('woff2'),
+        url('IRANSansXFaNum-Regular.woff') format('woff'),
+        url('IRANSansXFaNum-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
